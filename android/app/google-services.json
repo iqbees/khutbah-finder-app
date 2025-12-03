@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "551763092569",
+    "project_id": "gen-lang-client-0377859666",
+    "storage_bucket": "gen-lang-client-0377859666.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551763092569:android:ad0183b29db6f63eb2bd48",
+        "android_client_info": {
+          "package_name": "com.example.khutbah_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIad-jEG5DNSJejLEC2bl3IJ4z8sdOJC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551763092569:android:c397574fbc8d67e1b2bd48",
+        "android_client_info": {
+          "package_name": "com.example.khutbah_finder_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIad-jEG5DNSJejLEC2bl3IJ4z8sdOJC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551763092569:android:60400b3535c11e8fb2bd48",
+        "android_client_info": {
+          "package_name": "com.khutbahfinder.khutbah_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIad-jEG5DNSJejLEC2bl3IJ4z8sdOJC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
